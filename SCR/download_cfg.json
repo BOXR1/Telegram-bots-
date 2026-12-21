@@ -1,0 +1,14 @@
+{
+  "all": true,
+  "youtube": true,
+  "youtube_video": true,
+  "youtube_audio": true,
+  "tiktok": true,
+  "tiktok_video": true,
+  "tiktok_album": true,
+  "instagram": true,
+  "twitter": true,
+  "facebook": true,
+  "reddit": true,
+  "other": true
+}

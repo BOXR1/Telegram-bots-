@@ -1,0 +1,759 @@
+2026-10-18 00:19:33 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-10-18 00:19:33  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-10-18 00:19:33 | INFO     | SCR.bot | _build_storage:120
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-10-18 00:19:33 | INFO     | SCR.bot | <module>:145
+  ➤ Bot initialized successfully with Bot API 9.3 support
+
+2026-10-18 00:19:35 | INFO     | STARTUP.disk | _free_disk_space:48
+  ➤ 💾 مساحة القرص: 178251.5 MB متاح من 437540.9 MB
+
+2026-10-18 00:19:35 | INFO     | SCR.database.pool | _wal_checkpoint_with_retry:216
+  ➤ ✅ WAL checkpoint (PASSIVE): تم تنظيف ملف WAL
+
+2026-10-18 00:19:35 | INFO     | SCR.database.pool | init:198
+  ➤ ✅ Database pool: 5 اتصال جاهز + write_lock
+
+2026-10-18 00:19:35 | INFO     | root | init_database:333
+  ➤ ✅ تم تهيئة قاعدة البيانات بنجاح
+
+2026-10-18 00:19:35 | INFO     | SCR.bot | main:310
+  ➤ Database initialized
+
+2026-10-18 00:19:35 | INFO     | SCR.bot | main:314
+  ➤ Migrations applied
+
+2026-10-18 00:19:35 | INFO     | SCR.bot | main:318
+  ➤ Roulette columns initialized
+
+2026-10-18 00:19:35 | INFO     | SCR.bot | main:322
+  ➤ Roulette sessions recovered
+
+2026-10-18 00:19:35 | INFO     | SCR.core.health | start_health_server:40
+  ➤ ✅ Health server listening on :8000
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:48
+  ➤ ✅ تم تسجيل 134 أمر نصي للألعاب من الملف المركزي
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: animaljamad
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: channel_quiz
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: checkers
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: confession
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: connectfour
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: crossword
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: cups
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: duel
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: flag
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: ghayma
+
+2026-10-18 00:19:35 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: guess_dish
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: hideseek
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: mahabis
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: math
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: memory
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: millionaire
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: minesweeper
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: mostlikely
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: odd_word
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: proverbs
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: quickdraw
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: quiz
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: riddle
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: rps
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: scramble
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: speed_typing
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: spy
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: tictactoe
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: translation
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: wouldrather
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: xo8
+
+2026-10-18 00:19:36 | INFO     | SCR.games.registry | register_all_games:60
+  ➤ تم تسجيل 31/31 لعبة
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | register_game_modules:186
+  ➤ تم تسجيل 31 لعبة بنجاح
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | main:341
+  ➤ Scheduler setup complete
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | main:392
+  ➤ Starting polling... (drop_pending=False)
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | on_startup:191
+  ➤ Bot is starting up...
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | on_startup:195
+  ➤ Bot: @BOXFORBOT (ID: 8137129356)
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | on_startup:196
+  ➤ Bot API 9.3 features supported
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | on_startup:200
+  ➤ BOT_USERNAME updated to: BOXFORBOT
+
+2026-10-18 00:19:36 | INFO     | SCR.utils.subscription | resolve_channel_id:103
+  ➤ ✅ تم تحليل قناة الاشتراك: @Cosmetic_Alsinat → ID: -1004316875646 | الاسم: كوزمتك ام اسينات
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | on_startup:208
+  ➤ ✅ قناة الاشتراك الإجباري جاهزة: ID=-1004316875646
+
+2026-10-18 00:19:36 | INFO     | SCR.games.channel_quiz.db | init_channel_quiz_tables:77
+  ➤ ✅ تم تهيئة جداول channel_quiz بنجاح
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | on_startup:214
+  ➤ ✅ جداول channel_quiz جاهزة
+
+2026-10-18 00:19:36 | INFO     | SCR.bot | on_startup:248
+  ➤ ✅ تم تسجيل 5 أمر في قائمة Telegram (جميع النطاقات)
+
+2026-10-18 00:19:37 | INFO     | SCR.bot | on_startup:264
+  ➤ ✅ تم استعادة حالة الألعاب: 46 مخزناً / 3552 سجلاً وإعادة تشغيل 74 مؤقتاً (إجمالي المخازن المسجلة: 46)
+
+2026-10-18 00:19:37 | INFO     | SCR.bot | on_startup:272
+  ➤ ✅ تم استعادة الألعاب النشطة
+
+2026-10-18 00:20:10 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-10-18 00:20:10  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-10-18 00:20:10 | INFO     | SCR.bot | _build_storage:120
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-10-18 00:20:10 | INFO     | SCR.bot | <module>:145
+  ➤ Bot initialized successfully with Bot API 9.3 support
+
+2026-10-18 00:20:13 | INFO     | STARTUP.disk | _free_disk_space:48
+  ➤ 💾 مساحة القرص: 178242.6 MB متاح من 437540.9 MB
+
+2026-10-18 00:20:13 | INFO     | SCR.database.pool | _wal_checkpoint_with_retry:216
+  ➤ ✅ WAL checkpoint (PASSIVE): تم تنظيف ملف WAL
+
+2026-10-18 00:20:13 | INFO     | SCR.database.pool | init:198
+  ➤ ✅ Database pool: 5 اتصال جاهز + write_lock
+
+2026-10-18 00:20:13 | INFO     | root | init_database:333
+  ➤ ✅ تم تهيئة قاعدة البيانات بنجاح
+
+2026-10-18 00:20:13 | INFO     | SCR.bot | main:310
+  ➤ Database initialized
+
+2026-10-18 00:20:13 | INFO     | SCR.bot | main:314
+  ➤ Migrations applied
+
+2026-10-18 00:20:13 | INFO     | SCR.bot | main:318
+  ➤ Roulette columns initialized
+
+2026-10-18 00:20:13 | INFO     | SCR.bot | main:322
+  ➤ Roulette sessions recovered
+
+2026-10-18 00:20:13 | INFO     | SCR.core.health | start_health_server:40
+  ➤ ✅ Health server listening on :8000
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:48
+  ➤ ✅ تم تسجيل 134 أمر نصي للألعاب من الملف المركزي
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: animaljamad
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: channel_quiz
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: checkers
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: confession
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: connectfour
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: crossword
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: cups
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: duel
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: flag
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: ghayma
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: guess_dish
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: hideseek
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: mahabis
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: math
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: memory
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: millionaire
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: minesweeper
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: mostlikely
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: odd_word
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: proverbs
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: quickdraw
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: quiz
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: riddle
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: rps
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: scramble
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: speed_typing
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: spy
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: tictactoe
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: translation
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: wouldrather
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: xo8
+
+2026-10-18 00:20:13 | INFO     | SCR.games.registry | register_all_games:60
+  ➤ تم تسجيل 31/31 لعبة
+
+2026-10-18 00:20:13 | INFO     | SCR.bot | register_game_modules:186
+  ➤ تم تسجيل 31 لعبة بنجاح
+
+2026-10-18 00:20:13 | INFO     | SCR.bot | main:341
+  ➤ Scheduler setup complete
+
+2026-10-18 00:20:14 | INFO     | SCR.bot | main:392
+  ➤ Starting polling... (drop_pending=False)
+
+2026-10-18 00:20:14 | INFO     | SCR.bot | on_startup:191
+  ➤ Bot is starting up...
+
+2026-10-18 00:20:14 | INFO     | SCR.bot | on_startup:195
+  ➤ Bot: @BOXFORBOT (ID: 8137129356)
+
+2026-10-18 00:20:14 | INFO     | SCR.bot | on_startup:196
+  ➤ Bot API 9.3 features supported
+
+2026-10-18 00:20:14 | INFO     | SCR.bot | on_startup:200
+  ➤ BOT_USERNAME updated to: BOXFORBOT
+
+2026-10-18 00:20:14 | INFO     | SCR.utils.subscription | resolve_channel_id:103
+  ➤ ✅ تم تحليل قناة الاشتراك: @Cosmetic_Alsinat → ID: -1004316875646 | الاسم: كوزمتك ام اسينات
+
+2026-10-18 00:20:14 | INFO     | SCR.bot | on_startup:208
+  ➤ ✅ قناة الاشتراك الإجباري جاهزة: ID=-1004316875646
+
+2026-10-18 00:20:14 | INFO     | SCR.games.channel_quiz.db | init_channel_quiz_tables:77
+  ➤ ✅ تم تهيئة جداول channel_quiz بنجاح
+
+2026-10-18 00:20:14 | INFO     | SCR.bot | on_startup:214
+  ➤ ✅ جداول channel_quiz جاهزة
+
+2026-10-18 00:20:14 | INFO     | SCR.bot | on_startup:248
+  ➤ ✅ تم تسجيل 5 أمر في قائمة Telegram (جميع النطاقات)
+
+2026-10-18 00:20:15 | INFO     | SCR.bot | on_startup:264
+  ➤ ✅ تم استعادة حالة الألعاب: 46 مخزناً / 3552 سجلاً وإعادة تشغيل 74 مؤقتاً (إجمالي المخازن المسجلة: 46)
+
+2026-10-18 00:20:15 | INFO     | SCR.bot | on_startup:272
+  ➤ ✅ تم استعادة الألعاب النشطة
+
+2026-10-18 00:20:18 | WARNING  | SCR.handlers.kat | _send_kat_question:143
+  ➤ [KAT] فشل إرسال السؤال في -1004388357744: Telegram server says - Bad Request: message to be replied not found
+
+2026-10-18 00:20:20 | WARNING  | SCR.handlers.kat | _send_kat_question:143
+  ➤ [KAT] فشل إرسال السؤال في -1004388357744: Telegram server says - Bad Request: message to be replied not found
+
+2026-10-18 00:20:20 | WARNING  | SCR.handlers.kat | _send_kat_question:143
+  ➤ [KAT] فشل إرسال السؤال في -1004388357744: Telegram server says - Bad Request: message to be replied not found
+
+2026-10-18 00:20:26 | WARNING  | SCR.handlers.kat | _send_kat_question:143
+  ➤ [KAT] فشل إرسال السؤال في -1004388357744: Telegram server says - Bad Request: message to be replied not found
+
+2026-10-18 00:21:02 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-10-18 00:21:02  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-10-18 00:21:02 | INFO     | SCR.bot | _build_storage:120
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-10-18 00:21:02 | INFO     | SCR.bot | <module>:145
+  ➤ Bot initialized successfully with Bot API 9.3 support
+
+2026-10-18 00:21:05 | INFO     | STARTUP.disk | _free_disk_space:48
+  ➤ 💾 مساحة القرص: 178282.5 MB متاح من 437540.9 MB
+
+2026-10-18 00:21:05 | INFO     | SCR.database.pool | _wal_checkpoint_with_retry:216
+  ➤ ✅ WAL checkpoint (PASSIVE): تم تنظيف ملف WAL
+
+2026-10-18 00:21:05 | INFO     | SCR.database.pool | init:198
+  ➤ ✅ Database pool: 5 اتصال جاهز + write_lock
+
+2026-10-18 00:21:05 | INFO     | root | init_database:333
+  ➤ ✅ تم تهيئة قاعدة البيانات بنجاح
+
+2026-10-18 00:21:05 | INFO     | SCR.bot | main:310
+  ➤ Database initialized
+
+2026-10-18 00:21:05 | INFO     | SCR.bot | main:314
+  ➤ Migrations applied
+
+2026-10-18 00:21:05 | INFO     | SCR.bot | main:318
+  ➤ Roulette columns initialized
+
+2026-10-18 00:21:05 | INFO     | SCR.bot | main:322
+  ➤ Roulette sessions recovered
+
+2026-10-18 00:21:05 | INFO     | SCR.core.health | start_health_server:40
+  ➤ ✅ Health server listening on :8000
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:48
+  ➤ ✅ تم تسجيل 134 أمر نصي للألعاب من الملف المركزي
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: animaljamad
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: channel_quiz
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: checkers
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: confession
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: connectfour
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: crossword
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: cups
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: duel
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: flag
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: ghayma
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: guess_dish
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: hideseek
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: mahabis
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: math
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: memory
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: millionaire
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: minesweeper
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: mostlikely
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: odd_word
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: proverbs
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: quickdraw
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: quiz
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: riddle
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: rps
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: scramble
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: speed_typing
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: spy
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: tictactoe
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: translation
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: wouldrather
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: xo8
+
+2026-10-18 00:21:05 | INFO     | SCR.games.registry | register_all_games:60
+  ➤ تم تسجيل 31/31 لعبة
+
+2026-10-18 00:21:05 | INFO     | SCR.bot | register_game_modules:186
+  ➤ تم تسجيل 31 لعبة بنجاح
+
+2026-10-18 00:21:05 | INFO     | SCR.bot | main:341
+  ➤ Scheduler setup complete
+
+2026-10-18 00:21:05 | INFO     | SCR.bot | main:392
+  ➤ Starting polling... (drop_pending=False)
+
+2026-10-18 00:21:05 | INFO     | SCR.bot | on_startup:191
+  ➤ Bot is starting up...
+
+2026-10-18 00:21:06 | INFO     | SCR.bot | on_startup:195
+  ➤ Bot: @BOXFORBOT (ID: 8137129356)
+
+2026-10-18 00:21:06 | INFO     | SCR.bot | on_startup:196
+  ➤ Bot API 9.3 features supported
+
+2026-10-18 00:21:06 | INFO     | SCR.bot | on_startup:200
+  ➤ BOT_USERNAME updated to: BOXFORBOT
+
+2026-10-18 00:21:06 | INFO     | SCR.utils.subscription | resolve_channel_id:103
+  ➤ ✅ تم تحليل قناة الاشتراك: @Cosmetic_Alsinat → ID: -1004316875646 | الاسم: كوزمتك ام اسينات
+
+2026-10-18 00:21:06 | INFO     | SCR.bot | on_startup:208
+  ➤ ✅ قناة الاشتراك الإجباري جاهزة: ID=-1004316875646
+
+2026-10-18 00:21:06 | INFO     | SCR.games.channel_quiz.db | init_channel_quiz_tables:77
+  ➤ ✅ تم تهيئة جداول channel_quiz بنجاح
+
+2026-10-18 00:21:06 | INFO     | SCR.bot | on_startup:214
+  ➤ ✅ جداول channel_quiz جاهزة
+
+2026-10-18 00:21:07 | INFO     | SCR.bot | on_startup:248
+  ➤ ✅ تم تسجيل 5 أمر في قائمة Telegram (جميع النطاقات)
+
+2026-10-18 00:21:07 | INFO     | SCR.bot | on_startup:264
+  ➤ ✅ تم استعادة حالة الألعاب: 46 مخزناً / 3552 سجلاً وإعادة تشغيل 74 مؤقتاً (إجمالي المخازن المسجلة: 46)
+
+2026-10-18 00:21:07 | INFO     | SCR.bot | on_startup:272
+  ➤ ✅ تم استعادة الألعاب النشطة
+
+2026-10-18 00:21:56 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-10-18 00:21:56  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-10-18 00:21:56 | INFO     | SCR.bot | _build_storage:120
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-10-18 00:21:56 | INFO     | SCR.bot | <module>:145
+  ➤ Bot initialized successfully with Bot API 9.3 support
+
+2026-10-18 00:21:59 | INFO     | STARTUP.disk | _free_disk_space:48
+  ➤ 💾 مساحة القرص: 178274.0 MB متاح من 437540.9 MB
+
+2026-10-18 00:21:59 | INFO     | SCR.database.pool | _wal_checkpoint_with_retry:216
+  ➤ ✅ WAL checkpoint (PASSIVE): تم تنظيف ملف WAL
+
+2026-10-18 00:21:59 | INFO     | SCR.database.pool | init:198
+  ➤ ✅ Database pool: 5 اتصال جاهز + write_lock
+
+2026-10-18 00:21:59 | INFO     | root | init_database:333
+  ➤ ✅ تم تهيئة قاعدة البيانات بنجاح
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | main:310
+  ➤ Database initialized
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | main:314
+  ➤ Migrations applied
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | main:318
+  ➤ Roulette columns initialized
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | main:322
+  ➤ Roulette sessions recovered
+
+2026-10-18 00:21:59 | INFO     | SCR.core.health | start_health_server:40
+  ➤ ✅ Health server listening on :8000
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:48
+  ➤ ✅ تم تسجيل 134 أمر نصي للألعاب من الملف المركزي
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: animaljamad
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: channel_quiz
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: checkers
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: confession
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: connectfour
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: crossword
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: cups
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: duel
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: flag
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: ghayma
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: guess_dish
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: hideseek
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: mahabis
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: math
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: memory
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: millionaire
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: minesweeper
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: mostlikely
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: odd_word
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: proverbs
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: quickdraw
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: quiz
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: riddle
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: rps
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: scramble
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: speed_typing
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: spy
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: tictactoe
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: translation
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: wouldrather
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:57
+  ➤ ✅ تم تسجيل لعبة: xo8
+
+2026-10-18 00:21:59 | INFO     | SCR.games.registry | register_all_games:60
+  ➤ تم تسجيل 31/31 لعبة
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | register_game_modules:186
+  ➤ تم تسجيل 31 لعبة بنجاح
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | main:341
+  ➤ Scheduler setup complete
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | main:392
+  ➤ Starting polling... (drop_pending=False)
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | on_startup:191
+  ➤ Bot is starting up...
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | on_startup:195
+  ➤ Bot: @BOXFORBOT (ID: 8137129356)
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | on_startup:196
+  ➤ Bot API 9.3 features supported
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | on_startup:200
+  ➤ BOT_USERNAME updated to: BOXFORBOT
+
+2026-10-18 00:21:59 | INFO     | SCR.utils.subscription | resolve_channel_id:103
+  ➤ ✅ تم تحليل قناة الاشتراك: @Cosmetic_Alsinat → ID: -1004316875646 | الاسم: كوزمتك ام اسينات
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | on_startup:208
+  ➤ ✅ قناة الاشتراك الإجباري جاهزة: ID=-1004316875646
+
+2026-10-18 00:21:59 | INFO     | SCR.games.channel_quiz.db | init_channel_quiz_tables:77
+  ➤ ✅ تم تهيئة جداول channel_quiz بنجاح
+
+2026-10-18 00:21:59 | INFO     | SCR.bot | on_startup:214
+  ➤ ✅ جداول channel_quiz جاهزة
+
+2026-10-18 00:22:00 | INFO     | SCR.bot | on_startup:248
+  ➤ ✅ تم تسجيل 5 أمر في قائمة Telegram (جميع النطاقات)
+
+2026-10-18 00:22:00 | INFO     | SCR.bot | on_startup:264
+  ➤ ✅ تم استعادة حالة الألعاب: 46 مخزناً / 3552 سجلاً وإعادة تشغيل 74 مؤقتاً (إجمالي المخازن المسجلة: 46)
+
+2026-10-18 00:22:00 | INFO     | SCR.bot | on_startup:272
+  ➤ ✅ تم استعادة الألعاب النشطة
+
+2026-10-18 00:23:06 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-10-18 00:23:06  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-10-18 00:23:06 | INFO     | SCR.bot | _build_storage:120
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-10-18 00:23:06 | INFO     | SCR.bot | <module>:145
+  ➤ Bot initialized successfully with Bot API 9.3 support
+
