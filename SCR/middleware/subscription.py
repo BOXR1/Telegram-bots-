@@ -6,7 +6,7 @@ from typing import Callable, Dict, Any, Awaitable
 from aiogram import BaseMiddleware
 from aiogram.types import TelegramObject, Message, CallbackQuery
 
-from SCR.config import OWNER_ID
+from SCR.config import OWNER_ID, FORCE_SUB_ENABLED
 from SCR.middleware._helpers import (
     is_group_chat,
     is_bot_command,
@@ -33,6 +33,10 @@ class SubscriptionMiddleware(BaseMiddleware):
         data: Dict[str, Any]
     ) -> Any:
         from SCR.utils.subscription import check_subscription, invalidate_subscription_cache
+
+        # إذا كان الاشتراك الإجباري معطلاً في الإعدادات، مرر كل الأحداث دون فحص
+        if not FORCE_SUB_ENABLED:
+            return await handler(event, data)
 
         user = getattr(event, 'from_user', None)
         if not user:
