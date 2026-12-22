@@ -1282,3 +1282,322 @@ aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorCerti
 2026-12-22 11:12:32 | INFO     | STARTUP.disk | _free_disk_space:48
   ➤ 💾 مساحة القرص: 13617.8 MB متاح من 15258.8 MB
 
+2026-12-22 11:13:26 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:13:26  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:13:26 | INFO     | SCR.bot | _build_storage:120
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-12-22 11:13:26 | INFO     | SCR.bot | <module>:145
+  ➤ Bot initialized successfully with Bot API 9.3 support
+
+2026-12-22 11:13:27 | INFO     | __main__ | _kill_old_instances:164
+  ➤ إنهاء (TERM) نسخة قديمة: PID=7623
+
+2026-12-22 11:13:27 | INFO     | __main__ | _kill_old_instances:164
+  ➤ إنهاء (TERM) نسخة قديمة: PID=7627
+
+2026-12-22 11:14:31 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:14:31  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:14:39 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:14:39  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:14:46 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:14:46  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:15:26 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:15:26  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:15:36 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:15:36  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:17:55 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:17:55  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:17:55 | INFO     | SCR.bot | _build_storage:127
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-12-22 11:17:55 | INFO     | SCR.bot | <module>:152
+  ➤ Bot initialized successfully with Bot API 9.3 support
+
+2026-12-22 11:20:15 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:20:15  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:20:15 | INFO     | SCR.bot | _build_storage:127
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-12-22 11:20:15 | INFO     | SCR.bot | <module>:177
+  ➤ Bot module loaded (bot instance created via create_bot() in main())
+
+2026-12-22 11:20:25 | INFO     | STARTUP | _log_startup_banner:206
+  ➤ 
+╔══════════════════════════════════════════════╗
+║  🤖 Bot Logger Started — 2026-12-22 11:20:25  ║
+║  📁 All logs  : logs/all.log                 ║
+║  🔴 Errors    : logs/errors.log              ║
+║  💥 Crashes   : logs/crashes.log             ║
+╚══════════════════════════════════════════════╝
+
+2026-12-22 11:20:25 | INFO     | SCR.bot | _build_storage:127
+  ➤ FSM Storage: SQLiteStorage (دائم)
+
+2026-12-22 11:20:25 | INFO     | SCR.bot | <module>:177
+  ➤ Bot module loaded (bot instance created via create_bot() in main())
+
+2026-12-22 11:20:25 | INFO     | __main__ | _kill_old_instances:167
+  ➤ إنهاء (TERM) نسخة قديمة: PID=7913
+
+2026-12-22 11:20:25 | INFO     | __main__ | _kill_old_instances:167
+  ➤ إنهاء (TERM) نسخة قديمة: PID=7915
+
+2026-12-22 11:20:27 | ERROR    | SCR.bot | run_forever:433
+  ➤ Bot stopped unexpectedly, restarting in 2s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+2026-12-22 11:20:27 | INFO     | STARTUP.disk | _free_disk_space:51
+  ➤ 💾 مساحة القرص: 13602.6 MB متاح من 15258.8 MB
+
+2026-12-22 11:20:29 | ERROR    | SCR.bot | run_forever:433
+  ➤ Bot stopped unexpectedly, restarting in 4s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+2026-12-22 11:20:29 | INFO     | STARTUP.disk | _free_disk_space:51
+  ➤ 💾 مساحة القرص: 13602.6 MB متاح من 15258.8 MB
+
+2026-12-22 11:20:33 | ERROR    | SCR.bot | run_forever:433
+  ➤ Bot stopped unexpectedly, restarting in 8s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+2026-12-22 11:20:33 | INFO     | STARTUP.disk | _free_disk_space:51
+  ➤ 💾 مساحة القرص: 13602.6 MB متاح من 15258.8 MB
+
+2026-12-22 11:20:41 | ERROR    | SCR.bot | run_forever:433
+  ➤ Bot stopped unexpectedly, restarting in 16s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+2026-12-22 11:20:41 | INFO     | STARTUP.disk | _free_disk_space:51
+  ➤ 💾 مساحة القرص: 13602.6 MB متاح من 15258.8 MB
+
+2026-12-22 11:20:57 | ERROR    | SCR.bot | run_forever:433
+  ➤ Bot stopped unexpectedly, restarting in 32s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+2026-12-22 11:20:57 | INFO     | STARTUP.disk | _free_disk_space:51
+  ➤ 💾 مساحة القرص: 13602.6 MB متاح من 15258.8 MB
+
+2026-12-22 11:21:29 | ERROR    | SCR.bot | run_forever:433
+  ➤ Bot stopped unexpectedly, restarting in 60s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    logger.error(f"Bot stopped unexpectedly, restarting in {delay}s: {e}", exc_info=True)
+    ^^^^^^^^^^^^
+  File "/workspace/app/main.py", line 311, in main
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    logger.error(f"Bot stopped unexpectedly, restarting in {delay}s: {e}", exc_info=True)
+    ^^^^^^^^^^^^
+  File "/workspace/app/main.py", line 311, in main
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+2026-12-22 11:21:29 | INFO     | STARTUP.disk | _free_disk_space:51
+  ➤ 💾 مساحة القرص: 13604.9 MB متاح من 15258.8 MB
+
+2026-12-22 11:22:29 | ERROR    | SCR.bot | run_forever:433
+  ➤ Bot stopped unexpectedly, restarting in 60s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    logger.error(f"Bot stopped unexpectedly, restarting in {delay}s: {e}", exc_info=True)
+    ^^^^^^^^^^^^
+  File "/workspace/app/main.py", line 311, in main
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    logger.error(f"Bot stopped unexpectedly, restarting in {delay}s: {e}", exc_info=True)
+    ^^^^^^^^^^^^
+  File "/workspace/app/main.py", line 311, in main
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+2026-12-22 11:22:29 | INFO     | STARTUP.disk | _free_disk_space:51
+  ➤ 💾 مساحة القرص: 13604.7 MB متاح من 15258.8 MB
+

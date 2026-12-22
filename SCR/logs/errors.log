@@ -12,3 +12,212 @@
 📍 المكان  : start_health_server (سطر 43)
 ❌ الخطأ   : ⚠️ Health server failed to start: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): [errno 98] address already in use
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:20:27
+🔴 المستوى : ERROR
+📦 الموديول: SCR.bot
+📍 المكان  : run_forever (سطر 433)
+❌ الخطأ   : Bot stopped unexpectedly, restarting in 2s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:20:29
+🔴 المستوى : ERROR
+📦 الموديول: SCR.bot
+📍 المكان  : run_forever (سطر 433)
+❌ الخطأ   : Bot stopped unexpectedly, restarting in 4s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:20:33
+🔴 المستوى : ERROR
+📦 الموديول: SCR.bot
+📍 المكان  : run_forever (سطر 433)
+❌ الخطأ   : Bot stopped unexpectedly, restarting in 8s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:20:41
+🔴 المستوى : ERROR
+📦 الموديول: SCR.bot
+📍 المكان  : run_forever (سطر 433)
+❌ الخطأ   : Bot stopped unexpectedly, restarting in 16s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:20:57
+🔴 المستوى : ERROR
+📦 الموديول: SCR.bot
+📍 المكان  : run_forever (سطر 433)
+❌ الخطأ   : Bot stopped unexpectedly, restarting in 32s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    await main()
+  File "/workspace/app/main.py", line 311, in main
+    bot = create_bot(BOT_TOKEN)
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+    session=SafeEmojiSession(**_session_kwargs),
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:21:29
+🔴 المستوى : ERROR
+📦 الموديول: SCR.bot
+📍 المكان  : run_forever (سطر 433)
+❌ الخطأ   : Bot stopped unexpectedly, restarting in 60s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    logger.error(f"Bot stopped unexpectedly, restarting in {delay}s: {e}", exc_info=True)
+    ^^^^^^^^^^^^
+  File "/workspace/app/main.py", line 311, in main
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    logger.error(f"Bot stopped unexpectedly, restarting in {delay}s: {e}", exc_info=True)
+    ^^^^^^^^^^^^
+  File "/workspace/app/main.py", line 311, in main
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:22:29
+🔴 المستوى : ERROR
+📦 الموديول: SCR.bot
+📍 المكان  : run_forever (سطر 433)
+❌ الخطأ   : Bot stopped unexpectedly, restarting in 60s: BaseSession.__init__() got an unexpected keyword argument 'connector'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    logger.error(f"Bot stopped unexpectedly, restarting in {delay}s: {e}", exc_info=True)
+    ^^^^^^^^^^^^
+  File "/workspace/app/main.py", line 311, in main
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 428, in run_forever
+    logger.error(f"Bot stopped unexpectedly, restarting in {delay}s: {e}", exc_info=True)
+    ^^^^^^^^^^^^
+  File "/workspace/app/main.py", line 311, in main
+  File "/workspace/app/SCR/bot.py", line 152, in create_bot
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'connector'

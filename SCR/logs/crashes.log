@@ -46,3 +46,93 @@ Traceback (most recent call last):
   File "/workspace/app/SCR/scheduler/tasks.py", line 7, in <module>
     from apscheduler.schedulers.asyncio import AsyncIOScheduler
 ModuleNotFoundError: No module named 'apscheduler'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💥 CRASH  2026-12-22 11:14:31
+  TypeError: BaseSession.__init__() got an unexpected keyword argument 'session'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import SCR.bot; print('import OK')
+    ^^^^^^^^^^^^^^
+  File "/workspace/app/SCR/bot.py", line 108, in <module>
+    _bot_session = SafeEmojiSession(timeout=120, session=aiohttp.ClientSession(connector=_connector) if _connector else None)
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'session'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import SCR.bot; print('import OK')
+    ^^^^^^^^^^^^^^
+  File "/workspace/app/SCR/bot.py", line 108, in <module>
+    _bot_session = SafeEmojiSession(timeout=120, session=aiohttp.ClientSession(connector=_connector) if _connector else None)
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'session'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💥 CRASH  2026-12-22 11:14:39
+  TypeError: BaseSession.__init__() got an unexpected keyword argument 'session'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import SCR.bot
+  File "/workspace/app/SCR/bot.py", line 108, in <module>
+    _bot_session = SafeEmojiSession(timeout=120, session=aiohttp.ClientSession(connector=_connector) if _connector else None)
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'session'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import SCR.bot
+  File "/workspace/app/SCR/bot.py", line 108, in <module>
+    _bot_session = SafeEmojiSession(timeout=120, session=aiohttp.ClientSession(connector=_connector) if _connector else None)
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 142, in __init__
+    super().__init__(**kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: BaseSession.__init__() got an unexpected keyword argument 'session'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💥 CRASH  2026-12-22 11:15:36
+  RuntimeError: no running event loop
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 16, in <module>
+    from SCR.bot import bot, dp, logger
+  File "/workspace/app/SCR/bot.py", line 108, in <module>
+    _session_kwargs["connector"] = aiohttp.TCPConnector(ssl=False)
+                                   ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1002, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        keepalive_timeout=keepalive_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        timeout_ceil_threshold=timeout_ceil_threshold,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiohttp/connector.py", line 304, in __init__
+    loop = loop or asyncio.get_running_loop()
+                   ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 16, in <module>
+    from SCR.bot import bot, dp, logger
+  File "/workspace/app/SCR/bot.py", line 108, in <module>
+    _session_kwargs["connector"] = aiohttp.TCPConnector(ssl=False)
+                                   ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1002, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        keepalive_timeout=keepalive_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        timeout_ceil_threshold=timeout_ceil_threshold,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/tmp/kilo2/venv/lib/python3.13/site-packages/aiohttp/connector.py", line 304, in __init__
+    loop = loop or asyncio.get_running_loop()
+                   ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
