@@ -1,0 +1,48 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💥 CRASH  2026-12-22 11:10:36
+  ModuleNotFoundError: No module named 'apscheduler'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 20, in <module>
+    from SCR.scheduler import setup_scheduler
+  File "/workspace/app/SCR/scheduler/__init__.py", line 1, in <module>
+    from SCR.scheduler.tasks import (
+    ...<4 lines>...
+    )
+  File "/workspace/app/SCR/scheduler/tasks.py", line 7, in <module>
+    from apscheduler.schedulers.asyncio import AsyncIOScheduler
+ModuleNotFoundError: No module named 'apscheduler'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 20, in <module>
+    from SCR.scheduler import setup_scheduler
+  File "/workspace/app/SCR/scheduler/__init__.py", line 1, in <module>
+    from SCR.scheduler.tasks import (
+    ...<4 lines>...
+    )
+  File "/workspace/app/SCR/scheduler/tasks.py", line 7, in <module>
+    from apscheduler.schedulers.asyncio import AsyncIOScheduler
+ModuleNotFoundError: No module named 'apscheduler'
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💥 CRASH  2026-12-22 11:10:47
+  ModuleNotFoundError: No module named 'apscheduler'
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 20, in <module>
+    from SCR.scheduler import setup_scheduler
+  File "/workspace/app/SCR/scheduler/__init__.py", line 1, in <module>
+    from SCR.scheduler.tasks import (
+    ...<4 lines>...
+    )
+  File "/workspace/app/SCR/scheduler/tasks.py", line 7, in <module>
+    from apscheduler.schedulers.asyncio import AsyncIOScheduler
+ModuleNotFoundError: No module named 'apscheduler'
+📋 Stack Trace:
+Traceback (most recent call last):
+  File "/workspace/app/main.py", line 20, in <module>
+    from SCR.scheduler import setup_scheduler
+  File "/workspace/app/SCR/scheduler/__init__.py", line 1, in <module>
+    from SCR.scheduler.tasks import (
+    ...<4 lines>...
+    )
+  File "/workspace/app/SCR/scheduler/tasks.py", line 7, in <module>
+    from apscheduler.schedulers.asyncio import AsyncIOScheduler
+ModuleNotFoundError: No module named 'apscheduler'

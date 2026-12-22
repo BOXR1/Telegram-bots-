@@ -1,0 +1,14 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:12:22
+🔴 المستوى : WARNING
+📦 الموديول: SCR.core.health
+📍 المكان  : start_health_server (سطر 43)
+❌ الخطأ   : ⚠️ Health server failed to start: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): [errno 98] address already in use
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⏰ 2026-12-22 11:12:29
+🔴 المستوى : WARNING
+📦 الموديول: SCR.core.health
+📍 المكان  : start_health_server (سطر 43)
+❌ الخطأ   : ⚠️ Health server failed to start: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): [errno 98] address already in use
+
